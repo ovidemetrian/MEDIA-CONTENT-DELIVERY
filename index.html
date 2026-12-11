@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Media Content Delivery LLC, Phoenix, Arizona, since 1994: sound, video, light and control for presentation rooms, live shows and smart homes.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Media Content Delivery</title>
+<meta name="claude:search" content="Company website for Media Content Delivery, a Phoenix audio, video and control company founded in 1994. Visitors page through square slides covering services, the Director's Desk show controller, the IUDC connector standard, smart homes, the 10 Laws of AI and the Möbius Bar, then reach contact details. Dark navy stage over a slow amber-to-blue glow, like a presentation deck or a one-page studio site.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#0a1230">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a serious company site with a show-business pulse
+   IDEA a show-control desk: square stage, page by page, cue keys in Ovi's colours
+   PICTURE one drawing per page: screens, desk keys, connector hub, house, ten laws, Möbius band
+   COLOUR navy ground, amber glow left, blue right; cherry, amber, blue keys; green for action
+   TYPE Archivo 800 display + Inter text
+   LAYOUT header, square stage centred, tab row with Previous/Next; same on laptop and phone */
+:root{color-scheme:dark;--bg:#0a1230;--ink:#f4f1ea;--mute:#b9c3dd;--amber:#f4b322;--orange:#d97a06;--cherry:#74091c;--blue:#0d2a78;--green:#1f7a3a;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+.call .m{display:none}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+a{color:inherit}
+.lava{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.blob{position:absolute;width:90vmax;height:90vmax;border-radius:50%}
+.b1{left:-45vmax;top:-20vmax;background:radial-gradient(circle,rgba(242,140,20,.75),rgba(242,140,20,0) 62%);animation:drift1 26s ease-in-out infinite alternate}
+.b2{right:-45vmax;bottom:-30vmax;background:radial-gradient(circle,rgba(30,70,200,.7),rgba(30,70,200,0) 62%);animation:drift2 30s ease-in-out infinite alternate}
+.rays{position:absolute;left:50%;top:50%;width:160vmax;height:160vmax;margin:-80vmax 0 0 -80vmax;background:repeating-conic-gradient(rgba(255,255,255,.05) 0 4deg,transparent 4deg 18deg);animation:spin 120s linear infinite}
+.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 4s ease-in-out infinite}
+@keyframes drift1{to{transform:translate(18vmax,12vmax)}}
+@keyframes drift2{to{transform:translate(-16vmax,-14vmax)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:.9}}
+header,main,nav{position:relative;z-index:1}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) max(4vw,16px,env(safe-area-inset-right,0px)) 10px max(4vw,16px,env(safe-area-inset-left,0px))}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 17px/1.1 Archivo,sans-serif;letter-spacing:-.01em}
+.brand svg{width:40px;height:24px;flex:none}
+.call{white-space:nowrap;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.06)}
+main{flex:1;display:grid;place-items:center;padding:0 16px}
+.deck{width:min(92vw,calc(100svh - 190px),780px);aspect-ratio:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:22px;border:1px solid var(--line);background:rgba(7,13,38,.78);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.deck{container-type:inline-size}
+.deck::-webkit-scrollbar{display:none}
+.pg{flex:0 0 100%;scroll-snap-align:start;container-type:inline-size;display:grid;grid-template-rows:auto 1fr auto;gap:3cqi;padding:6.5cqi}
+.pg h1,.pg h2{font:800 clamp(24px,7.6cqi,54px)/1.05 Archivo,sans-serif;letter-spacing:-.02em;margin:0}
+.pg h1{font-size:clamp(28px,9.4cqi,66px)}
+.sub{margin:1.6cqi 0 0;color:var(--mute);font-size:clamp(13px,3.7cqi,20px);line-height:1.4}
+.pg p{margin:0;font-size:clamp(13px,3.7cqi,20px);line-height:1.45}
+.art{position:relative;display:grid;place-items:center;min-height:0}
+.art svg{width:100%;height:100%;max-height:100%}
+.row{display:flex;flex-wrap:wrap;gap:2.4cqi;margin-top:2.6cqi}
+.key{display:inline-block;text-decoration:none;color:#fff;font:700 clamp(13px,3.5cqi,18px)/1 Inter,sans-serif;padding:3cqi 4.4cqi;min-height:44px;border-radius:12px;box-shadow:0 5px 0 rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.25);transition:transform .08s,box-shadow .08s;border:0;cursor:pointer;display:inline-flex;align-items:center}
+.key:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.45)}
+.k-red{background:linear-gradient(#9a1230,var(--cherry))}
+.k-amb{background:linear-gradient(var(--orange),var(--amber));color:#1a1206}
+.k-blu{background:linear-gradient(#1a3fa3,var(--blue))}
+.k-grn{background:linear-gradient(#2f9a50,var(--green))}
+.motto{color:var(--amber);font-weight:600}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.6cqi 4cqi;align-content:center}
+.svc h3{margin:0;font:700 clamp(14px,3.9cqi,21px)/1.2 Archivo,sans-serif;display:flex;gap:2cqi;align-items:center}
+.svc h3 i{width:2.4cqi;height:2.4cqi;min-width:8px;min-height:8px;border-radius:3px;flex:none}
+.svc p{color:var(--mute);font-size:clamp(13px,3.3cqi,18px)!important;margin-top:.8cqi!important}
+.desk{display:grid;grid-template-columns:repeat(3,1fr);gap:3cqi;width:88%}
+.desk .key{justify-content:center;font-size:clamp(12px,3.6cqi,20px);padding:6cqi 1cqi;letter-spacing:.02em}
+.desk .go{grid-column:1/-1;padding:5cqi;font-size:clamp(14px,4.6cqi,26px);box-shadow:0 5px 0 rgba(0,0,0,.45),0 0 28px rgba(47,154,80,.55)}
+.laws{display:grid;grid-template-columns:repeat(5,1fr);gap:2.2cqi;width:86%}
+.laws b{aspect-ratio:1;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);font:800 clamp(16px,6cqi,34px) Archivo,sans-serif;background:rgba(255,255,255,.04)}
+.laws b:nth-child(6){background:linear-gradient(var(--orange),var(--amber));color:#1a1206;border:0}
+.big{font:800 clamp(26px,9cqi,62px)/1 Archivo,sans-serif;letter-spacing:-.02em;text-decoration:none;white-space:nowrap;color:var(--amber)}
+.cred{color:var(--mute);font-size:13px!important}
+svg text{font-family:Inter,sans-serif;font-weight:600}
+nav{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;width:min(92vw,780px);margin:12px auto calc(14px + env(safe-area-inset-bottom,0px))}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;justify-content:safe center}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none}
+.tabs button,.arrow{font:600 14px Inter,sans-serif;color:var(--mute);background:transparent;border:1px solid transparent;border-radius:999px;padding:9px 12px;min-height:44px;white-space:nowrap;cursor:pointer}
+.tabs button[aria-selected=true]{color:#fff;background:rgba(255,255,255,.1);border-color:var(--line)}
+.arrow{color:#fff;border-color:var(--line);background:rgba(255,255,255,.06);width:44px;padding:0;font-size:20px}
+.arrow:disabled{opacity:.3}
+button:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#badge{position:fixed;z-index:5;right:16px;top:72px;touch-action:none;user-select:none;cursor:grab;font:800 12px/1 Archivo,sans-serif;letter-spacing:.06em;color:#1a1206;background:linear-gradient(var(--orange),var(--amber));padding:9px 13px;border-radius:999px;box-shadow:0 0 18px rgba(244,179,34,.65);animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 30px rgba(244,179,34,.95)}}
+#info{position:fixed;inset:0;z-index:6;display:grid;place-items:center;background:rgba(4,8,24,.7);padding:16px}
+#info>div{max-width:460px;background:#0e1a46;border:1px solid var(--line);border-radius:18px;padding:24px}
+#info h2{font:800 26px/1.1 Archivo,sans-serif;margin:0 0 10px}
+#info p{color:var(--mute);margin:0 0 12px}
+@media(max-width:600px){.call span{display:none}.call .m{display:inline}.brand b{font-size:15px}.tabs{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.blob,.rays,.spark,#badge{animation:none}}
+</style>
+</head>
+<body>
+
+<div class="lava" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="rays"></div><i class="spark" style="left:12%;top:22%"></i><i class="spark" style="left:78%;top:14%;animation-delay:1.3s"></i><i class="spark" style="left:88%;top:70%;animation-delay:2.1s"></i><i class="spark" style="left:30%;top:84%;animation-delay:.6s"></i><i class="spark" style="left:55%;top:8%;animation-delay:3s"></i></div>
+
+<header>
+  <a class="brand" href="#home"><svg viewBox="0 0 40 24" aria-hidden="true"><rect x="1" y="9" width="7" height="13" rx="1.5" fill="#d97a06"/><rect x="11" y="5" width="11" height="17" rx="2" fill="#f4b322"/><rect x="25" y="2" width="14" height="20" rx="2" fill="#3b63d8"/></svg><b>Media Content Delivery</b></a>
+  <a class="call" href="tel:6024332222"><span>(602) 433-2222</span><b class="m">Call</b></a>
+</header>
+
+<main><div class="deck" id="deck" tabindex="0" aria-label="Site pages">
+
+<section class="pg" id="home" data-name="Home">
+  <div><h1>Media Content Delivery</h1><p class="sub">Sound, video, light and control for the rooms where it matters. Phoenix, Arizona, since 1994.</p></div>
+  <div class="art"><svg viewBox="0 0 300 150" aria-label="A phone, a tablet and a wall screen linked by signal arcs">
+    <defs><linearGradient id="sc" x1="0" x2="1"><stop offset="0" stop-color="#f28c14"/><stop offset="1" stop-color="#1e46c8"/></linearGradient></defs>
+    <rect x="14" y="68" width="38" height="66" rx="7" fill="#0e1a46" stroke="#f4b322" stroke-width="2"/><rect x="19" y="75" width="28" height="50" rx="2" fill="url(#sc)"/>
+    <rect x="76" y="44" width="78" height="90" rx="8" fill="#0e1a46" stroke="#f4b322" stroke-width="2"/><rect x="82" y="51" width="66" height="76" rx="3" fill="url(#sc)"/>
+    <rect x="176" y="22" width="114" height="74" rx="6" fill="#0e1a46" stroke="#f4b322" stroke-width="2"/><rect x="182" y="28" width="102" height="62" rx="2" fill="url(#sc)"/><path d="M226 96h14l6 30h-26z" fill="#1b2a63"/><rect x="208" y="126" width="50" height="6" rx="3" fill="#1b2a63"/>
+    <g fill="none" stroke="#f4b322" stroke-width="2.5" stroke-linecap="round"><path d="M58 80q8-8 12 0"/><path d="M56 72q14-14 24 0" opacity=".6"/><path d="M160 60q8-8 12 0"/><path d="M158 52q14-14 24 0" opacity=".6"/></g>
+  </svg></div>
+  <div><p class="motto">Screen to screen to screen · any time, any device, any format</p><div class="row"><button class="key k-red" data-go="services">See what we build</button><a class="key k-blu" href="tel:6024332222">Call (602) 433-2222</a></div></div>
+</section>
+
+<section class="pg" id="services" data-name="Services">
+  <div><h2>What we build</h2><p class="sub">Designed, installed and tuned end to end, brand-neutral.</p></div>
+  <div class="svc">
+    <div><h3><i style="background:#9a1230"></i>Presentation rooms</h3><p>Corporate studios with two-way broadcast, podcast and video mixing.</p></div>
+    <div><h3><i style="background:#f4b322"></i>Live shows</h3><p>Switching, live mixing, PTZ cameras, streaming over RTMP, SRT and HLS.</p></div>
+    <div><h3><i style="background:#3b63d8"></i>AV over IP</h3><p>Dante, NDI and HDMI over IP on managed networks.</p></div>
+    <div><h3><i style="background:#2f9a50"></i>Smart homes</h3><p>Crestron, Lutron, Control4, Sonos and Josh.ai, whole-house.</p></div>
+    <div><h3><i style="background:#d97a06"></i>Control interfaces</h3><p>Panels designed around the hardware they run.</p></div>
+    <div><h3><i style="background:#9fb3ff"></i>Sound</h3><p>Speaker design, digital amplification and room tuning.</p></div>
+  </div>
+  <div></div>
+</section>
+
+<section class="pg" id="desk" data-name="Director's Desk">
+  <div><h2>Director's Desk</h2><p class="sub">One desk runs the whole show.</p></div>
+  <div class="art"><div class="desk"><span class="key k-red">SOUND</span><span class="key k-amb">LIGHT</span><span class="key k-blu">CAMERA</span><span class="key k-grn go">ACTION</span></div></div>
+  <div><p>Sound, video, lights and graphics move on one GO. Each crew member gets their own tasks silently on a phone. The show runs on its own EpicOS server, with or without the internet.</p><div class="row"><a class="key k-grn" href="https://ovidemetrian.github.io/directors-desk/">Open the Desk</a></div></div>
+</section>
+
+<section class="pg" id="iudc" data-name="IUDC">
+  <div><h2>IUDC</h2><p class="sub">Intelligent Universal Digital Connector</p></div>
+  <div class="art"><svg viewBox="0 0 280 170" aria-label="Mic, camera, lights, screens, crew and AI all linked to one IUDC hub">
+    <g stroke="#f4b322" stroke-width="2" opacity=".7"><line x1="140" y1="85" x2="45" y2="40"/><line x1="140" y1="85" x2="45" y2="130"/><line x1="140" y1="85" x2="235" y2="40"/><line x1="140" y1="85" x2="235" y2="130"/><line x1="140" y1="85" x2="140" y2="20"/><line x1="140" y1="85" x2="140" y2="150"/></g>
+    <g fill="#0e1a46" stroke="#9fb3ff" stroke-width="1.5"><rect x="9" y="27" width="72" height="26" rx="13"/><rect x="9" y="117" width="72" height="26" rx="13"/><rect x="199" y="27" width="72" height="26" rx="13"/><rect x="199" y="117" width="72" height="26" rx="13"/><rect x="104" y="7" width="72" height="26" rx="13"/><rect x="104" y="137" width="72" height="26" rx="13"/></g>
+    <rect x="103" y="68" width="74" height="34" rx="8" fill="url(#sc)"/>
+    <g fill="#f4f1ea" font-size="14" text-anchor="middle"><text x="45" y="45">Mic</text><text x="45" y="135">Lights</text><text x="235" y="45">Camera</text><text x="235" y="135">Screens</text><text x="140" y="25">Crew</text><text x="140" y="155">AI</text><text x="140" y="90" font-size="15" font-weight="800">IUDC</text></g>
+  </svg></div>
+  <div><p>One open standard so every maker's gear, every crew member and AI meet on equal terms. Control and signals in one place, free of codec licensing. Draft v0.1, open to makers.</p><div class="row"><a class="key k-blu" href="https://ovidemetrian.github.io/directors-desk/connector/spec.html">Read the spec</a></div></div>
+</section>
+
+<section class="pg" id="homes" data-name="Smart Homes">
+  <div><h2>EPIC HOME</h2><p class="sub">Smart Homes by Ovi, our residential branch since 2017.</p></div>
+  <div class="art"><svg viewBox="0 0 280 150" aria-label="A house with lit windows">
+    <path d="M60 70 140 18 220 70z" fill="#1b2a63"/><rect x="72" y="68" width="136" height="74" fill="#0e1a46" stroke="#9fb3ff" stroke-width="1.5"/>
+    <g fill="#f4b322"><rect x="86" y="80" width="30" height="22" rx="2"/><rect x="164" y="80" width="30" height="22" rx="2"/><rect x="86" y="110" width="30" height="22" rx="2" opacity=".6"/></g><rect x="164" y="110" width="30" height="22" rx="2" fill="#3b63d8"/>
+    <rect x="128" y="104" width="24" height="38" rx="2" fill="#74091c"/><line x1="20" y1="142" x2="260" y2="142" stroke="#9fb3ff" stroke-width="1.5"/>
+  </svg></div>
+  <div><p>Whole-house audio, video, lighting and control with Crestron, Lutron, Control4, Sonos and Josh.ai, run from one simple panel.</p><div class="row"><a class="key k-amb" href="https://www.smarthomesbyovi.com">Visit Smart Homes by Ovi</a></div></div>
+</section>
+
+<section class="pg" id="laws" data-name="10 Laws">
+  <div><h2>The 10 Laws of AI</h2><p class="sub">Synthiosis: creation through coexistence.</p></div>
+  <div class="art"><div class="laws"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b>10</b></div></div>
+  <div><p>A plain-language code for AI that respects human time: truth over politeness, no loops, no manipulation, every claim saved so it can be verified. Law Six: humor is fundamental.</p><div class="row"><a class="key k-red" href="https://10lawsofai.com">Read the 10 Laws</a></div></div>
+</section>
+
+<section class="pg" id="mobius" data-name="Möbius Bar">
+  <div><h2>The Möbius Bar</h2><p class="sub">The after-hours side of the house.</p></div>
+  <div class="art"><svg viewBox="0 0 280 170" aria-label="A Möbius band in amber and blue">
+    <defs><linearGradient id="mb" x1="0" x2="1"><stop offset="0" stop-color="#f28c14"/><stop offset="1" stop-color="#3b63d8"/></linearGradient></defs>
+    <path d="M40 85C40 25 120 25 140 85S240 145 240 85 160 25 140 85 40 145 40 85Z" fill="none" stroke="url(#mb)" stroke-width="26" stroke-linejoin="round"/>
+    <path d="M40 85C40 25 120 25 140 85S240 145 240 85 160 25 140 85 40 145 40 85Z" fill="none" stroke="#0a1230" stroke-width="3" opacity=".7"/>
+  </svg></div>
+  <div><p>Music, stories and comedy from the Eternal Bartender, where every ending loops back to a beginning.</p><div class="row"><a class="key k-amb" href="https://youtube.com/@mobiusbar">Watch on YouTube</a></div></div>
+</section>
+
+<section class="pg" id="contact" data-name="Contact">
+  <div><h2>Let's build your room</h2><p class="sub">Media Content Delivery LLC · Phoenix, Arizona</p></div>
+  <div class="art"><div style="display:grid;gap:3cqi;justify-items:center;text-align:center"><a class="big" href="tel:6024332222">(602) 433-2222</a><a href="mailto:ovidemetrian@gmail.com" style="font-size:clamp(15px,4.2cqi,24px);font-weight:600">ovidemetrian@gmail.com</a></div></div>
+  <div><div class="row" style="justify-content:center"><a class="key k-red" href="tel:6024332222">Call</a><a class="key k-blu" href="mailto:ovidemetrian@gmail.com">Email</a></div><p class="cred" style="text-align:center;margin-top:3cqi">Design by Ovi Demetrian · built with Claude</p></div>
+</section>
+
+</div></main>
+
+<nav><button class="arrow" id="prev" aria-label="Previous page">‹</button><div class="tabs" id="tabs" role="tablist"></div><button class="arrow" id="next" aria-label="Next page">›</button></nav>
+
+<div id="badge" role="button" tabindex="0" aria-label="About this site">MADE BY OVI</div>
+<div id="info" hidden><div role="dialog" aria-label="About this site"><h2>Made by Ovi</h2><p>Media Content Delivery LLC began in Phoenix in 1994 as Absolute Sound Systems. Today it designs and builds audio, video, lighting and control systems, from homes to presentation rooms and live shows.</p><p>This site is a square stage you page through, the same on a phone and a computer. Design by Ovi Demetrian, built with Claude.</p><button class="key k-blu" id="close">Close</button></div></div>
+
+<script>
+{
+const deck=document.getElementById('deck'),pages=[...deck.querySelectorAll('.pg')],tabs=document.getElementById('tabs'),prev=document.getElementById('prev'),next=document.getElementById('next');
+tabs.innerHTML=pages.map((p,i)=>`<button role="tab" data-i="${i}">${p.dataset.name}</button>`).join('');
+const tabBtns=[...tabs.children];
+let cur=-1;
+function go(i,smooth=true){i=Math.max(0,Math.min(pages.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:smooth?'smooth':'auto'})}
+function mark(){const i=Math.round(deck.scrollLeft/deck.clientWidth);if(i===cur)return;cur=i;tabBtns.forEach((b,j)=>b.setAttribute('aria-selected',j===i));tabBtns[i].scrollIntoView({block:'nearest',inline:'nearest'});prev.disabled=i===0;next.disabled=i===pages.length-1;history.replaceState(null,'','#'+pages[i].id)}
+deck.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{if(!document.getElementById('info').hidden)return;if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(pages.findIndex(p=>p.id===b.dataset.go)));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();go(pages.findIndex(p=>p.id===a.getAttribute('href').slice(1)))});
+function fromHash(smooth){const i=pages.findIndex(p=>'#'+p.id===location.hash);go(i<0?0:i,smooth)}
+addEventListener('hashchange',()=>fromHash(true));
+new ResizeObserver(()=>go(Math.max(cur,0),false)).observe(deck);
+fromHash(false);mark();
+const badge=document.getElementById('badge'),info=document.getElementById('info');
+let sx,sy,ox,oy,moved=false,down=false;
+badge.addEventListener('pointerdown',e=>{down=true;moved=false;sx=e.clientX;sy=e.clientY;const r=badge.getBoundingClientRect();ox=r.left;oy=r.top;badge.setPointerCapture(e.pointerId)});
+badge.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)+Math.abs(dy)>5)moved=true;if(!moved)return;badge.style.left=Math.max(4,Math.min(innerWidth-badge.offsetWidth-4,ox+dx))+'px';badge.style.top=Math.max(4,Math.min(innerHeight-badge.offsetHeight-4,oy+dy))+'px';badge.style.right='auto'});
+badge.addEventListener('pointerup',()=>{down=false;if(!moved)info.hidden=false});
+badge.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();info.hidden=false}});
+document.getElementById('close').onclick=()=>info.hidden=true;
+info.addEventListener('click',e=>{if(e.target===info)info.hidden=true});
+}
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+
+</body>
+</html>
